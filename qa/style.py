@@ -35,9 +35,9 @@ CSS = """
 <style>
 @import url('https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css');
 html, body, [class*="css"], .stMarkdown, button, input, textarea { font-family: %(font)s; }
-.block-container { padding-top: 2.2rem; max-width: 1320px; }
+.block-container { padding-top: 4rem; max-width: 1320px; }
 h1, h2, h3 { letter-spacing: -0.02em; }
-.page-title { font-size: 32px; line-height: 1.2; font-weight: 800; margin: 0; color: %(ink)s; }
+.page-title { font-size: 32px; line-height: 1.35; font-weight: 800; margin: 0; color: %(ink)s; }
 .page-sub { color: %(mute)s; margin: 4px 0 18px; font-size: 15px; }
 .kpi { border: 1px solid %(line)s; border-radius: 10px; padding: 14px 16px 12px; background: #fff; height: 100%%; }
 .kpi .lab { font-size: 13px; color: %(mute)s; }
